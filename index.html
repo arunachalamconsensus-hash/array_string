@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Array Explorer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="container">
+      <h1>Array Explorer</h1>
+      <div class="input_container">
+        <input type="text" id="words" placeholder="Enter words separated by commas" />
+<button onclick="sortWords()">Sort</button>
+<button onclick="reverseWords()">Reverse</button>
+<button onclick="toUpper()">Uppercase</button>
+<button onclick="longestWord()">Longest Word</button>
+<button onclick="shortestWord()">Shortest Word</button>
+<input type="text" id="startChar" placeholder="Enter start character" maxlength="1" />
+<button onclick="startsWithChar()">Starts With</button>
+<input type="number" id="lengthValue" placeholder="Enter length" />
+<button onclick="filterLength()">Filter by Length</button>
+</div>
+<div class="result" id="result"></div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
